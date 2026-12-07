@@ -1,286 +1,143 @@
 <!doctype html>
 <html lang="fr">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="Portfolio de Ahma Diakhate, développeur web full-stack spécialisé dans la création d'applications modernes, fiables et centrées sur l'utilisateur."
-    />
-    <link rel="stylesheet" href="style.css" />
-    <title>Ahma Diakhate | Développeur Full-Stack</title>
-  </head>
-  <body>
-    <header class="site-header">
-      <div class="brand" aria-label="Ahma Diakhate">
-        <img src="IMG_20250428_153630.jpg" alt="Portrait d'Ahma Diakhate" />
-        <div class="brand-text">
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <meta
+        name="description"
+        content="Ahma Diakhate, développeur web full-stack. Je conçois des applications web utiles avec JavaScript, PHP et MySQL. Découvrez mes projets."
+      />
+      <meta name="theme-color" content="#f4f5ef" />
+      <link rel="preconnect" href="https://fonts.googleapis.com" />
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+      <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+      />
+      <link rel="stylesheet" href="style.css" />
+      <title>Ahma Diakhate — Développeur web full-stack</title>
+    </head>
+    <body>
+      <a class="skip-link" href="#contenu">Aller au contenu</a>
+      <header class="site-header">
+        <a class="brand" href="#accueil" aria-label="Ahma Diakhate, accueil">
+          <span class="brand-mark" aria-hidden="true">A.</span>
           <span class="brand-name">Ahma Diakhate</span>
-          <span class="brand-role">Full-Stack Developer</span>
-        </div>
-      </div>
+        </a>
+        <nav class="main-nav" aria-label="Navigation principale">
+          <a href="#projets">Projets</a>
+          <a href="#expertise">Expertise</a>
+          <a href="#a-propos">À propos</a>
+          <a class="nav-contact" href="#contact">Parlons de votre projet <span aria-hidden="true">↗</span></a>
+        </nav>
+      </header>
 
-      <nav class="main-nav" aria-label="Navigation principale">
-        <a href="#accueil">Accueil</a>
-        <a href="#a-propos">À propos</a>
-        <a href="#competences">Compétences</a>
-        <a href="#projets">Projets</a>
-        <a href="#contact">Contact</a>
-      </nav>
-    </header>
-
-    <main>
-      <section id="accueil" class="hero">
-        <div class="hero-copy">
-          <p class="eyebrow">
-            Développeur web • Créateur de solutions numériques
-          </p>
-          <h1>Je transforme des idées en expériences digitales utiles.</h1>
-          <p class="intro">
-            Je conçois et développe des applications web modernes,
-            fonctionnelles et évolutives, en transformant des idées en solutions
-            concrètes, performantes et centrées sur l'utilisateur.
-          </p>
-
-          <div class="hero-actions">
-            <a href="#projets" class="btn btn-primary">Découvrir mes projets</a>
-            <a href="#contact" class="btn btn-secondary">Me contacter</a>
-          </div>
-
-          <div class="tech-stack" aria-label="Technologies maîtrisées">
-            <span>HTML</span>
-            <span>CSS</span>
-            <span>JavaScript</span>
-            <span>React</span>
-            <span>PHP</span>
-            <span>MySQL</span>
-            <span>Python</span>
-          </div>
-        </div>
-
-        <div class="hero-visual" aria-hidden="true">
-          <div class="mini-card card-main">
-            <span class="label">Disponible</span>
-            <strong>Pour des projets web</strong>
-          </div>
-          <div class="mini-card card-secondary">
-            <span class="label">Focus</span>
-            <strong>UX + performance</strong>
-          </div>
-        </div>
-      </section>
-
-      <section id="a-propos" class="about section-card">
-        <h2>À propos</h2>
-        <div class="about-content">
-          <p>
-            Je suis un développeur web passionné par la technologie, la création
-            de solutions numériques utiles et l’amélioration continue. Mon
-            approche repose sur une logique claire : comprendre le besoin,
-            concevoir une expérience fluide et développer une application
-            solide, fiable et facile à faire évoluer.
-          </p>
-          <p>
-            J’aime travailler sur des projets qui allient esthétique,
-            performance et fonctionnalité. Que ce soit pour concevoir une
-            interface moderne, intégrer une logique métier ou optimiser une
-            solution existante, mon objectif reste le même : créer des produits
-            qui ont un vrai impact.
-          </p>
-        </div>
-      </section>
-
-      <section id="competences" class="skills section-card">
-        <h2>Compétences</h2>
-        <p class="section-intro">
-          Technologies et outils avec lesquels je travaille.
-        </p>
-
-        <div class="skill-container">
-          <div class="skill-category">
-            <h3>Frontend</h3>
-            <ul>
-              <li>HTML5</li>
-              <li>CSS3</li>
-              <li>JavaScript</li>
-              <li>React</li>
-            </ul>
-          </div>
-
-          <div class="skill-category">
-            <h3>Backend</h3>
-            <ul>
-              <li>PHP</li>
-              <li>Python</li>
-              <li>API REST</li>
-            </ul>
-          </div>
-
-          <div class="skill-category">
-            <h3>Bases de données</h3>
-            <ul>
-              <li>SQL</li>
-              <li>MySQL</li>
-              <li>Modélisation</li>
-            </ul>
-          </div>
-
-          <div class="skill-category">
-            <h3>Outils</h3>
-            <ul>
-              <li>Git</li>
-              <li>GitHub</li>
-              <li>VS Code</li>
-            </ul>
-          </div>
-
-          <div class="skill-category">
-            <h3>En apprentissage</h3>
-            <ul>
-              <li>Node.js</li>
-              <li>MongoDB</li>
-              <li>Next.js</li>
-            </ul>
-          </div>
-        </div>
-      </section>
-
-      <section id="projets" class="projects section-card">
-        <h2>Projets</h2>
-        <div class="projects-container">
-          <article class="project">
-            <img
-              src="images/Capture d’écran 2026-11-04 111822.png"
-              width="300"
-              height="200"
-              alt="Capture du projet IdeaForge"
-            />
-            <div class="project-body">
-              <h3>IdeaForge</h3>
-              <p>
-                Plateforme de gestion d’idées et d’objectifs qui aide les
-                utilisateurs à organiser leurs tâches, suivre leur progression
-                et structurer leurs projets de manière claire.
-              </p>
-              <p class="languages">HTML • CSS • PHP • MySQL</p>
-              <div class="project-links">
-                <a
-                  href="https://github.com/hmdiakhate-wq/tasks_manager"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >GitHub</a
-                >
-                <a
-                  href="https://tasksmanager.free.je"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >Site web</a
-                >
-              </div>
+      <main id="contenu">
+        <section id="accueil" class="hero">
+          <div class="hero-copy">
+            <p class="eyebrow"><span class="status-dot"></span> Développeur web full-stack</p>
+            <h1>Je développe<br /><span>des applications</span><br />web utiles.</h1>
+            <p class="intro">
+              Je conçois et développe des applications web de l’interface à la base de données,
+              avec une attention particulière à la clarté, à l’usage et aux détails.
+            </p>
+            <div class="hero-actions">
+              <a href="#projets" class="button button-dark">Voir mes projets <span aria-hidden="true">↓</span></a>
+              <a href="mailto:contact.ahmadiakhate@gmail.com" class="text-link">Me contacter <span aria-hidden="true">↗</span></a>
             </div>
-          </article>
-
-          <article class="project">
-            <img
-              src="images/Capture d’écran 2026-11-04 112327.png"
-              width="300"
-              height="200"
-              alt="Capture de la plateforme de réservation"
-            />
-            <div class="project-body">
-              <h3>Plateforme de réservation</h3>
-              <p>
-                Application de réservation pensée pour simplifier la prise en
-                charge des demandes et améliorer la gestion des disponibilités,
-                des réservations et des interactions clients.
-              </p>
-              <p class="languages">HTML • CSS • JavaScript • PHP • MySQL</p>
-              <div class="project-links">
-                <a
-                  href="https://github.com/hmdiakhate-wq/reservation_plateforme"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >GitHub</a
-                >
-                <a
-                  href="https://reservationplateforme.infinityfreeapp.com"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >Site web</a
-                >
-              </div>
+            <div class="hero-stack" aria-label="Technologies principales">
+              <span>JavaScript</span><span>PHP</span><span>MySQL</span><span>React</span>
             </div>
-          </article>
+          </div>
+          <div class="hero-portrait">
+            <img src="IMG_20250428_153630.jpg" alt="Portrait d’Ahma Diakhate" />
+            <div class="portrait-note"><span>Disponible pour</span><strong>projets & opportunités</strong></div>
+            <span class="portrait-index" aria-hidden="true">01 — 04</span>
+          </div>
+          <a class="scroll-cue" href="#projets"><span aria-hidden="true">↓</span> Explorer le portfolio</a>
+        </section>
 
-          <article class="project">
-            <img
-              src="images/Capture d’écran 2026-11-04 112203.png"
-              width="300"
-              height="200"
-              alt="Capture du site e-commerce"
-            />
-            <div class="project-body">
-              <h3>E-commerce</h3>
-              <p>
-                Boutique en ligne conçue pour offrir une expérience d’achat
-                simple et agréable, avec une interface claire, des produits bien
-                présentés et une logique de commande fluide.
-              </p>
-              <p class="languages">HTML • CSS • JavaScript • PHP • MySQL</p>
-              <div class="project-links">
-                <a
-                  href="https://github.com/hmdiakhate-wq/marketplace"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >GitHub</a
-                >
-                <a
-                  href="https://marketplace.wuaze.com"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >Site web</a
-                >
-              </div>
+        <section id="projets" class="projects section-shell">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Sélection de travaux</p>
+              <h2>Du concret, <span>du fonctionnel.</span></h2>
             </div>
-          </article>
-        </div>
-      </section>
+            <p class="section-aside">Des projets web pensés autour de vrais usages et de parcours simples.</p>
+          </div>
+          <div class="projects-grid">
+            <article class="project project-featured">
+              <a class="project-image" href="https://tasksmanager.free.je" target="_blank" rel="noopener noreferrer" aria-label="Voir la démo IdeaForge">
+                <img src="images/Capture d’écran 2026-11-04 111822.png" width="1366" height="768" loading="lazy" alt="Interface d’IdeaForge, application de gestion de tâches" />
+                <span class="image-arrow" aria-hidden="true">↗</span>
+              </a>
+              <div class="project-content">
+                <div class="project-title"><span class="project-number">01</span><h3>IdeaForge</h3></div>
+                <p>Une plateforme pour organiser idées, objectifs et tâches, puis suivre leur progression au même endroit.</p>
+                <div class="project-footer"><p class="project-tech">PHP <span>·</span> MySQL <span>·</span> HTML/CSS</p><div class="project-links"><a href="https://tasksmanager.free.je" target="_blank" rel="noopener noreferrer">Voir le site <span aria-hidden="true">↗</span></a><a href="https://github.com/hmdiakhate-wq/tasks_manager" target="_blank" rel="noopener noreferrer">Code source <span aria-hidden="true">↗</span></a></div></div>
+              </div>
+            </article>
 
-      <section id="contact" class="contact section-card">
-        <h2>Contact</h2>
-        <p>
-          Vous avez un projet, une opportunité ou une idée à concrétiser ?
-          N’hésitez pas à me contacter. Je serais ravi d’échanger avec vous.
-        </p>
+            <article class="project">
+              <a class="project-image" href="https://reservationplateforme.infinityfreeapp.com" target="_blank" rel="noopener noreferrer" aria-label="Voir la démo de la plateforme de réservation">
+                <img src="images/Capture d’écran 2026-11-04 112327.png" width="1366" height="768" loading="lazy" alt="Interface de recherche de créneaux de la plateforme de réservation" />
+                <span class="image-arrow" aria-hidden="true">↗</span>
+              </a>
+              <div class="project-content">
+                <div class="project-title"><span class="project-number">02</span><h3>Réservation</h3></div>
+                <p>Un parcours pour consulter les disponibilités et réserver un créneau en quelques étapes.</p>
+                <div class="project-footer"><p class="project-tech">JavaScript <span>·</span> PHP <span>·</span> MySQL</p><div class="project-links"><a href="https://reservationplateforme.infinityfreeapp.com" target="_blank" rel="noopener noreferrer">Voir le site <span aria-hidden="true">↗</span></a><a href="https://github.com/hmdiakhate-wq/reservation_plateforme" target="_blank" rel="noopener noreferrer">Code source <span aria-hidden="true">↗</span></a></div></div>
+              </div>
+            </article>
 
-        <div class="links">
-          <a
-            href="http://wa.me/221767764741"
-            target="_blank"
-            rel="noreferrer"
-            class="contact-link whatsapp"
-            >WhatsApp</a
-          >
-          <a
-            href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=contact.ahmadiakhate@gmail.com"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="contact-link gmail"
-            >Écrire par Gmail</a
-          >
-          <a
-            href="https://www.linkedin.com/in/ahma-d-32a86b355"
-            target="_blank"
-            rel="noreferrer"
-            class="contact-link linkedin"
-            >LinkedIn</a
-          >
-        </div>
-      </section>
-    </main>
+            <article class="project">
+              <a class="project-image" href="https://marketplace.wuaze.com" target="_blank" rel="noopener noreferrer" aria-label="Voir la démo de la boutique en ligne">
+                <img src="images/Capture d’écran 2026-11-04 112203.png" width="1366" height="768" loading="lazy" alt="Tableau de bord de la boutique en ligne" />
+                <span class="image-arrow" aria-hidden="true">↗</span>
+              </a>
+              <div class="project-content">
+                <div class="project-title"><span class="project-number">03</span><h3>Marketplace</h3></div>
+                <p>Une boutique en ligne avec un espace de gestion pour présenter les produits et suivre les commandes.</p>
+                <div class="project-footer"><p class="project-tech">JavaScript <span>·</span> PHP <span>·</span> MySQL</p><div class="project-links"><a href="https://marketplace.wuaze.com" target="_blank" rel="noopener noreferrer">Voir le site <span aria-hidden="true">↗</span></a><a href="https://github.com/hmdiakhate-wq/marketplace" target="_blank" rel="noopener noreferrer">Code source <span aria-hidden="true">↗</span></a></div></div>
+              </div>
+            </article>
+          </div>
+        </section>
 
-    <footer>
-      <p>© 2026 Ahma Diakhate. Tous droits réservés.</p>
-    </footer>
+        <section id="expertise" class="expertise section-shell">
+          <div class="section-heading">
+            <div><p class="eyebrow">Ce que j’apporte</p><h2>Du front au <span>back-end.</span></h2></div>
+            <p class="section-aside">Une approche pratique pour transformer un besoin en produit web cohérent.</p>
+          </div>
+          <div class="expertise-grid">
+            <article class="expertise-item"><span class="expertise-index">01</span><h3>Interfaces web</h3><p>Des interfaces accessibles, responsives et faciles à parcourir.</p><div class="tag-list"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span></div></article>
+            <article class="expertise-item"><span class="expertise-index">02</span><h3>Logique applicative</h3><p>Des fonctionnalités utiles, reliées à des parcours compréhensibles.</p><div class="tag-list"><span>PHP</span><span>Python</span><span>API REST</span></div></article>
+            <article class="expertise-item"><span class="expertise-index">03</span><h3>Données & outils</h3><p>Des données structurées et un flux de travail versionné.</p><div class="tag-list"><span>MySQL</span><span>SQL</span><span>Git</span><span>GitHub</span></div></article>
+          </div>
+          <p class="learning-note"><span>En exploration</span> Node.js · MongoDB · Next.js</p>
+        </section>
+
+        <section id="a-propos" class="about-band">
+          <div class="about-inner">
+            <p class="eyebrow">Un peu de méthode</p>
+            <h2>Comprendre le besoin.<br /><span>Construire avec intention.</span></h2>
+            <p class="about-copy">Je suis développeur web full-stack et j’aime donner forme à des outils numériques utiles. Mon approche : clarifier le problème, concevoir un parcours simple, puis développer une solution soignée et facile à faire évoluer.</p>
+            <a href="https://www.linkedin.com/in/ahma-d-32a86b355" target="_blank" rel="noopener noreferrer" class="text-link">Mon profil LinkedIn <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="about-stamp" aria-hidden="true"><span>WEB</span><span>DESIGN</span><span>BUILD</span></div>
+        </section>
+
+        <section id="contact" class="contact section-shell">
+          <div><p class="eyebrow">Une idée en tête ?</p><h2>Faisons-en<br /><span>quelque chose d’utile.</span></h2><p class="contact-copy">Projet, collaboration ou opportunité professionnelle : je serais ravi d’en discuter.</p></div>
+          <div class="contact-actions">
+            <a class="contact-email" href="mailto:contact.ahmadiakhate@gmail.com">contact.ahmadiakhate@gmail.com <span aria-hidden="true">↗</span></a>
+            <a href="https://wa.me/221767764741" target="_blank" rel="noopener noreferrer">WhatsApp <span aria-hidden="true">↗</span></a>
+            <a href="https://www.linkedin.com/in/ahma-d-32a86b355" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/hmdiakhate-wq" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer"><a class="brand" href="#accueil"><span class="brand-mark" aria-hidden="true">A.</span><span class="brand-name">Ahma Diakhate</span></a><p>Développeur web full-stack</p><span>© 2026</span></footer>
   </body>
 </html>
